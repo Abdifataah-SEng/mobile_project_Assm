@@ -1,4 +1,28 @@
-# assm_project
+# Login CRUD App
+
+A Flutter group assignment demonstrating login, registration, and user profile
+CRUD (create, read, update, delete). User data is stored locally in SQLite on
+the device; no server or account setup is required.
+
+## Requirements
+
+- Flutter SDK 3.47 or newer (includes Dart 3.14 or newer)
+- Git
+- Android Studio with an Android emulator, or a connected Android phone
+- For iOS or macOS: a Mac with Xcode
+
+Check your Flutter setup:
+
+```bash
+flutter doctorgit clone https://github.com/<YOUR-USERNAME>/<REPOSITORY-NAME>.git
+cd <REPOSITORY-NAME>
+flutter pub getflutter devices
+flutter runflutter run -d <DEVICE-ID>flutter build apk --releasebuild/app/outputs/flutter-apk/app-release.apkgit pull
+git switch -c <your-feature-name>flutter analyze
+git add .
+git commit -m "Describe your changes"
+git push -u origin <your-feature-name>
+The project has no automated tests yet, so I left out `flutter test` as a verification step.# assm_project
 
 A new Flutter project.
 
